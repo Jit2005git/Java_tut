@@ -47,5 +47,6 @@ public class main {
             default -> System.out.println("Invalid day");
         }
     
+        
     }
 }
